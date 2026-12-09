@@ -1,0 +1,18 @@
+﻿{
+    "scripts":  {
+                    "start":  "node --no-warnings --watch index.js",
+                    "test":  "echo \"Error: no test specified\" \u0026\u0026 exit 1"
+                },
+    "description":  "",
+    "dependencies":  {
+                         "@tensorflow/tfjs":  "4.22.0"
+                     },
+    "version":  "0.0.1",
+    "author":  "",
+    "name":  "exemplo-00",
+    "main":  "index.js",
+    "license":  "ISC",
+    "keywords":  [
+
+                 ]
+}

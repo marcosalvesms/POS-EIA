@@ -1,0 +1,7 @@
+# Dependências iniciais; versões serão fixadas após validação do ambiente.
+numpy
+pandas
+scikit-learn
+matplotlib
+jupyterlab
+pytest

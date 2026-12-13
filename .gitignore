@@ -1,2 +1,26 @@
 node_modules/
 npm-debug.log*
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Credenciais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dados locais e artefatos
+/datasets/raw/
+**/data/raw/
+*.pt
+*.pth
+*.onnx
+*.pkl
+.DS_Store
